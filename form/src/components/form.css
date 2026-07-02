@@ -1,0 +1,45 @@
+.form-container {
+  width: 400px;
+  height: 400px;
+  margin: 50px auto;
+  padding: 20px;
+  border: 2px solid #0b0b0b;
+  border-radius: 10px;
+  color: black;
+  background-color:aqua;
+}
+
+h1 {
+  text-align: center;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  margin-top: 10px;
+}
+
+input {
+  padding: 8px;
+  margin-top: 5px;
+}
+
+button {
+  margin-top: 15px;
+  padding: 10px;
+  cursor: pointer;
+}
+
+.checkbox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 15px;
+}
+
+.checkbox input {
+  width: auto;
+}
